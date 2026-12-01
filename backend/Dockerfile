@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # No RUN --mount=type=cache here: Railway rejects cache mounts whose id is not
 # prefixed with one service's id, and this file builds several services.
-FROM oven/bun:1@sha256:1d22548f177f4ff38e0c15baa3c2c46c6c2060ba2d1bc573bb4720b407548f1d AS frontend-build
+FROM oven/bun:1@sha256:3aa040e5445efa09d75bb428a64ba50db13e2b3ac9b6b0c7f145615f62b2ee18 AS frontend-build
 WORKDIR /app
 COPY package.json bun.lock /app/
 COPY frontend/package.json /app/frontend/
