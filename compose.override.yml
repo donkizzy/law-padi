@@ -1,7 +1,7 @@
 services:
 
   proxy:
-    image: traefik:3.6
+    image: traefik:v3.8
     ports:
       - "80:80"
       - "8090:8080"
@@ -90,7 +90,7 @@ services:
       SMTP_TLS: "false"
 
   mailpit:
-    image: axllent/mailpit:v1.27.8
+    image: axllent/mailpit:v1.34.0
     ports:
       - "8025:8025"
       - "1025:1025"
